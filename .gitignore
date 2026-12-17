@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+mlruns/
+models/*.joblib
+models/metrics.json
+.terraform/
+terraform/.terraform.lock.hcl
